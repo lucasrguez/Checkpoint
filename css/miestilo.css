@@ -1,0 +1,815 @@
+.border-radius {
+    border-radius: 30px;
+}
+
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.tektur-uniquifier{
+  font-family: "Tektur", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+
+.btn-naranja {
+    background-color: #fA802A !important;
+    color: white !important;
+    border-radius: 30px !important;
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+}
+
+.btn-outline-primary {
+    outline: none !important;
+    stroke: none !important;
+    box-shadow: 0 0 0 0.25rem rgb(255, 153, 0) !important;
+    color: white !important;
+}
+
+.stroke-naranja {
+    background-color: #fA802A;
+    height: 20px;
+}
+
+.centrar_imagen {
+    padding-top: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 50%;
+}
+
+.centrar_imagen_colegas {
+    padding-top: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 25%;
+}
+
+#hero {
+    background-image: url(../img/HOME\ _\ 1.png);
+    background-size: cover;
+    position: center;
+    height: 945px;
+}
+
+#heroCONTACT {
+    background-image: url(../img/contactBG.png);
+    background-size: cover;
+    position: center;
+    height: 1150px;
+}
+
+.texto_blanco {
+    color: white;
+}
+
+.texto_naranja {
+    color: #fA802A;
+}
+
+.navbar_color {
+    background-color: #25425F;
+}
+
+.navbar_color a {
+    color: white;
+}
+
+#backgroundbrick {
+    background-image: url(../img/HOMEbackground.png);
+    background-size: cover;
+    position: center;
+    height: 850px;
+}
+
+#YEARS {
+    padding-top: 100px;
+}
+
+.margen_interno_columna {
+    padding-top: 60px;
+}
+
+.pequeno_padding {
+    padding-top: 20px;
+    padding-left: 500px;
+    padding-right: 250px;
+}
+
+.margen_interno_iconos {
+    padding-top: 60px;
+}
+
+.enmedio {
+    padding-top: 120px;
+}
+
+.abajito {
+    padding-top: 200px;
+}
+
+.margen_externo_columna {
+    margin-right: 30px;
+}
+
+#footer_negro {
+    padding: 10px;
+    background: black;
+}
+
+#footer_negro a {
+    color: white;
+    text-decoration: none;
+}
+
+#footer_azul {
+    background: #101F54;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.icono_grande {
+    font-size: 25px;
+}
+
+.icono_gigante {
+    font-size: 150px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 0px 10px rgba(0, 195, 255, 0.5);
+}
+
+.texto_grande {
+    font-size: 120px;
+}
+
+.texto_mediano {
+    font-size: 30px;
+}
+
+.texto_mediagrande {
+    font-size: 60px;
+}
+
+#background_home2 {
+    background-image: url(../img/HOME2background.png);
+    background-size: cover;
+    position: center;
+    height: 850px;
+}
+
+
+#background_home3 {
+    background-image: url(../img/HOME3background.png);
+    background-size: cover;
+    position: center;
+    height: 850px;
+}
+
+#background_home7 {
+    background-image: url(../img/HOME3background.png);
+    background-size: cover;
+    position: center;
+    height: 1300px;
+}
+
+#background_home8 {
+    background-image: url(../img/HOME3background.png);
+    background-size: cover;
+    position: center;
+    height: 2300px;
+}
+
+.parrafo_mediano {
+    font-size: 15px;
+}
+
+.team-titles {
+    font-size: 100px;
+    color: white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.team-subt {
+    color: white;
+}
+
+.col-margin {
+    margin-left: 40px;
+}
+
+.parrafo-team {
+    font-size: 24px;
+    text-align: justify;
+    margin-top: 25px;
+}
+
+.team-margin-button {
+    margin-top: 50px;
+}
+
+.parrafo-team-grande {
+    font-size: 45px;
+}
+
+.btn-outline-primary-team {
+    outline: none !important;
+    stroke: none !important;
+    box-shadow: 0 0 0 0.25rem rgb(255, 153, 0) !important;
+    color: white !important;
+    font-size: 45px !important;
+}
+
+#heroTEAM {
+    background-image: url(../img/Team.png);
+    background-size: cover;
+    position: center;
+    height: 945px;
+}
+
+/* Estilos para el contenedor de filtros */
+.filters-container {
+    background-color: transparent;
+    padding: 30px;
+    /* Aumentado el padding para más espacio interior */
+    width: 100%;
+    max-width: 1600px;
+    /* Ancho máximo aún mayor */
+    margin: 20px auto 60px auto;
+    /* Márgenes para centrar y separar del resto del contenido */
+    color: #fff;
+}
+
+/* Título */
+.filters-title {
+    text-align: center;
+    font-size: 50px;
+    /* Título mucho más grande */
+    margin-bottom: 40px;
+    /* Más espacio debajo del título */
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Contenedor de la cuadrícula de filtros */
+.filters-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    /* Espacio aún mayor entre los elementos */
+}
+
+/* Estilo para cada filtro */
+.filter-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.filter-input,
+.filter-dropdown-input {
+    width: 100%;
+    padding: 20px 25px;
+    /* Aumentado el padding para campos de entrada más grandes */
+    border: 3px solid #fff;
+    /* Borde más grueso */
+    background-color: transparent;
+    border-radius: 8px;
+    /* Bordes más redondeados */
+    font-size: 22px;
+    /* Texto más grande en los inputs */
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.filter-input::placeholder,
+.filter-dropdown-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.dropdown-icon {
+    position: absolute;
+    right: 25px;
+    /* Ajustado para el nuevo padding */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 22px;
+    /* Ícono más grande */
+    pointer-events: none;
+}
+
+/* Estilo para el botón */
+.button-filter {
+    grid-column: 2 / span 2;
+    justify-self: center;
+    margin-top: 40px;
+    /* Más espacio sobre el botón */
+}
+
+.filter-button {
+    padding: 18px 50px;
+    /* Botón más grande */
+    border: none;
+    background-color: #fff;
+    color: #333;
+    font-size: 22px;
+    /* Fuente más grande en el botón */
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Media Queries para diseño responsivo */
+@media (max-width: 1200px) {
+    .filters-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .button-filter {
+        grid-column: 1 / span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-filter {
+        grid-column: 1 / span 1;
+        justify-self: stretch;
+    }
+}
+
+/* Estilos para la sección completa de categorías */
+.categories-section {
+    width: 150%;
+    max-width: 1500px;
+    /* Ancho máximo del contenedor */
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+/* Título de la sección */
+.section-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* Contenedor de la cuadrícula de categorías */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 2 columnas de igual ancho */
+    gap: 20px;
+    /* Espacio entre las tarjetas */
+}
+
+/* Estilo para cada tarjeta de categoría */
+.category-card {
+    position: relative;
+    overflow: hidden;
+    /* Oculta cualquier parte de la imagen que sobresalga */
+    border-radius: 10px;
+}
+
+/* Estilo de las imágenes */
+.category-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Asegura que la imagen cubra el área sin distorsionarse */
+    display: block;
+}
+
+/* Contenido de texto que aparece sobre la imagen */
+.card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+    /* Gradiente oscuro en la parte inferior */
+    color: #fff;
+    text-align: left;
+    transform: translateY(100%);
+    /* Oculta el contenido fuera del área visible */
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el cursor sobre la tarjeta */
+.category-card:hover .card-content {
+    transform: translateY(0);
+    /* Muestra el contenido al pasar el cursor */
+}
+
+/* Título de la tarjeta */
+.card-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Descripción de la tarjeta */
+.card-description {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+
+/* Media Queries para diseño responsivo */
+@media (max-width: 768px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+        /* Una columna en dispositivos móviles */
+    }
+}
+
+#background_home4 {
+    background-image: url(../img/home\ 4.jpg);
+    background-size: cover;
+    position: center;
+    min-height: 1200px;
+    height: auto;
+
+}
+
+.contact_padding {
+    padding-top: 50px;
+    padding-right: 1000px;
+    padding-left: 100px;
+}
+
+/* Estilos para el contenedor de filtros */
+.filters-container {
+    background-color: transparent;
+    padding: 30px;
+    /* Aumentado el padding para más espacio interior */
+    width: 100%;
+    max-width: 1600px;
+    /* Ancho máximo aún mayor */
+    margin: 20px auto 60px auto;
+    /* Márgenes para centrar y separar del resto del contenido */
+    color: #fff;
+}
+
+/* Título */
+.filters-title {
+    text-align: center;
+    font-size: 50px;
+    /* Título mucho más grande */
+    margin-bottom: 40px;
+    /* Más espacio debajo del título */
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Contenedor de la cuadrícula de filtros */
+.filters-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    /* Espacio aún mayor entre los elementos */
+}
+
+/* Estilo para cada filtro */
+.filter-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.filter-input,
+.filter-dropdown-input {
+    width: 100%;
+    padding: 20px 25px;
+    /* Aumentado el padding para campos de entrada más grandes */
+    border: 3px solid #fff;
+    /* Borde más grueso */
+    background-color: transparent;
+    border-radius: 8px;
+    /* Bordes más redondeados */
+    font-size: 22px;
+    /* Texto más grande en los inputs */
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.filter-input::placeholder,
+.filter-dropdown-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.dropdown-icon {
+    position: absolute;
+    right: 25px;
+    /* Ajustado para el nuevo padding */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 22px;
+    /* Ícono más grande */
+    pointer-events: none;
+}
+
+/* Estilo para el botón */
+.button-filter {
+    grid-column: 2 / span 2;
+    justify-self: center;
+    margin-top: 40px;
+    /* Más espacio sobre el botón */
+}
+
+.filter-button {
+    padding: 18px 50px;
+    /* Botón más grande */
+    border: none;
+    background-color: #fff;
+    color: #333;
+    font-size: 22px;
+    /* Fuente más grande en el botón */
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Media Queries para diseño responsivo */
+@media (max-width: 1200px) {
+    .filters-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .button-filter {
+        grid-column: 1 / span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-filter {
+        grid-column: 1 / span 1;
+        justify-self: stretch;
+    }
+}
+
+/* Estilos para la sección completa de categorías */
+.categories-section {
+    width: 150%;
+    max-width: 1500px;
+    /* Ancho máximo del contenedor */
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+/* Título de la sección */
+.section-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* Contenedor de la cuadrícula de categorías */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 2 columnas de igual ancho */
+    gap: 20px;
+    /* Espacio entre las tarjetas */
+}
+
+/* Estilo para cada tarjeta de categoría */
+.category-card {
+    position: relative;
+    overflow: hidden;
+    /* Oculta cualquier parte de la imagen que sobresalga */
+    border-radius: 10px;
+}
+
+/* Estilo de las imágenes */
+.category-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Asegura que la imagen cubra el área sin distorsionarse */
+    display: block;
+}
+
+/* Contenido de texto que aparece sobre la imagen */
+.card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+    /* Gradiente oscuro en la parte inferior */
+    color: #fff;
+    text-align: left;
+    transform: translateY(100%);
+    /* Oculta el contenido fuera del área visible */
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el cursor sobre la tarjeta */
+.category-card:hover .card-content {
+    transform: translateY(0);
+    /* Muestra el contenido al pasar el cursor */
+}
+
+/* Título de la tarjeta */
+.card-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Descripción de la tarjeta */
+.card-description {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+
+/* Media Queries para diseño responsivo */
+@media (max-width: 768px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+        /* Una columna en dispositivos móviles */
+    }
+}
+
+#background_home4 {
+    background-image: url(../img/home\ 4.jpg);
+    background-size: cover;
+    position: center;
+    min-height: 1200px;
+    height: auto;
+
+}
+
+.header-container {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.blog-posts {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.post {
+    background-color: #101F54;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.post-content {
+    padding: 20px;
+}
+
+.post-content h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.post-content p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 300px;
+}
+
+.sidebar-top {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-bottom {
+    background-color: #101F54;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-bottom h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.5rem;
+    color: #fff;
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+}
+
+.sidebar-bottom ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-bottom li {
+    margin-bottom: 10px;
+}
+
+.sidebar-bottom a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 1rem;
+    display: block;
+    padding: 8px;
+    border-radius: 4px;
+    background-color: #333;
+    transition: background-color 0.3s;
+}
+
+.sidebar-bottom a:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        max-width: 100%;
+    }
+}
